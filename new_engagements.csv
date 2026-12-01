@@ -1,0 +1,8 @@
+engagement_id,client_account,workstream,owner,start_date,due_date,allocated_budget,actual_spend,progress_percentage,status
+ENG-109,ABC Health,Reporting,A. Kumar,01-11-2026,01-12-2026,100000,75000,75,On Track
+ENG-110,XYZ Retail,Deployment,S. Rao,02-11-2026,05-12-2026,150000,90000,60,On Track
+ENG-111,Green Energy,Analytics,P. Das,03-11-2026,10-12-2026,200000,125000,50,At Risk
+ENG-112,Bright Finance,Operations,M. Shah,04-11-2026,15-12-2026,120000,80000,65,On Track
+ENG-113,Star Logistics,Support,R. Iyer,05-11-2026,20-12-2026,180000,110000,55,Delayed
+ENG-114,XYZ Retail,Analytics,S. Rao,06-11-2026,20-12-2026,100000,40000,40,On Track
+ENG-115,XYZ Retail,Analytics,S. Rao,07-11-2026,21-12-2026,50000,70000,40,On Track
