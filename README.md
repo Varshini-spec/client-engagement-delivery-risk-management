@@ -73,13 +73,12 @@ Enter your PostgreSQL password when prompted.
 
 
 
-
-
 ## Database Schema
+
+### 1. Main Database Tables
 
 ```mermaid
 erDiagram
-
     Clients ||--o{ Engagements : has
 
     Clients {
@@ -100,7 +99,12 @@ erDiagram
         varchar status
         int client_id FK
     }
+```
 
+### 2. ETL Support Tables
+
+```mermaid
+erDiagram
     staging_engagements {
         varchar engagement_id
         varchar client_account
@@ -129,17 +133,6 @@ erDiagram
         timestamp rejected_at
     }
 ```
-
-
-
-
-
-
-
-
-```
-
-
 
 
 
