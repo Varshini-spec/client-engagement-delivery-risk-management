@@ -73,10 +73,13 @@ Enter your PostgreSQL password when prompted.
 
 
 
+
+
 ## Database Schema
 
 ```mermaid
 erDiagram
+
     Clients ||--o{ Engagements : has
 
     Clients {
@@ -86,7 +89,6 @@ erDiagram
 
     Engagements {
         varchar engagement_id PK
-        int client_id FK
         varchar client_account
         varchar workstream
         varchar owner
@@ -96,6 +98,7 @@ erDiagram
         numeric actual_spend
         numeric progress_percentage
         varchar status
+        int client_id FK
     }
 
     staging_engagements {
@@ -103,14 +106,37 @@ erDiagram
         varchar client_account
         varchar workstream
         varchar owner
+        text start_date
+        text due_date
+        text allocated_budget
+        text actual_spend
+        text progress_percentage
+        varchar status
     }
 
     etl_rejected_records {
         varchar engagement_id
         varchar client_account
+        varchar workstream
+        varchar owner
+        text start_date
+        text due_date
+        text allocated_budget
+        text actual_spend
+        text progress_percentage
+        varchar status
         text rejection_reason
         timestamp rejected_at
     }
+```
+
+
+
+
+
+
+
+
 ```
 
 
