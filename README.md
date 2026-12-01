@@ -18,7 +18,7 @@ The project focuses on data validation, duplicate handling, data quality, and an
 2. Validate records based on budget, progress percentage, and date conditions.
 3. Load valid records into a staging table.
 4. Insert new records into the main Engagements table.
-5. Identify and skip duplicate records.
+5. Check for existing engagement IDs using SQL `WHERE NOT EXISTS` and skip duplicate records.
 6. Store invalid records in a rejected-records table with rejection reasons.
 
 ## Database Tables
