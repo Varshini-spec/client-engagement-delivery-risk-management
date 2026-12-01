@@ -61,7 +61,7 @@ python etl_pipeline.py
 
 Enter your PostgreSQL password when prompted.
 
-## Key Learning Outcomes
+## Key Features
 
 - Working with CSV files using Python.
 - Connecting Python applications to PostgreSQL.
@@ -69,7 +69,20 @@ Enter your PostgreSQL password when prompted.
 - Handling duplicate and rejected records.
 - Using SQL for database operations and data analysis.
 
+## Sample ETL Output
 
+The pipeline was tested with 7 records:
+
+- Total records processed: 7
+- Valid records: 6
+- Rejected records: 1
+- Rejection reason: Actual spend exceeded allocated budget.
+
+  ## Future Improvements
+
+- Add logging to track ETL pipeline execution.
+- Schedule automated pipeline execution.
+- Add unit tests to improve data validation and reliability.
 
 
 
