@@ -69,3 +69,51 @@ Enter your PostgreSQL password when prompted.
 - Handling duplicate and rejected records.
 - Using SQL for database operations and data analysis.
 
+
+
+
+
+## Database Schema
+
+```mermaid
+erDiagram
+    Clients ||--o{ Engagements : has
+
+    Clients {
+        int client_id PK
+        varchar client_account
+    }
+
+    Engagements {
+        varchar engagement_id PK
+        int client_id FK
+        varchar client_account
+        varchar workstream
+        varchar owner
+        date start_date
+        date due_date
+        numeric allocated_budget
+        numeric actual_spend
+        numeric progress_percentage
+        varchar status
+    }
+
+    staging_engagements {
+        varchar engagement_id
+        varchar client_account
+        varchar workstream
+        varchar owner
+    }
+
+    etl_rejected_records {
+        varchar engagement_id
+        varchar client_account
+        text rejection_reason
+        timestamp rejected_at
+    }
+```
+
+
+
+
+
